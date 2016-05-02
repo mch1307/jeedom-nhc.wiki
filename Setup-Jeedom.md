@@ -7,7 +7,8 @@ Case is not sensitive.
 
 ## Jeedom Equipment
 Create new equipment of type Script
-![](http://i.imgur.com/Ohi9azl.png) ![](http://i.imgur.com/ZZWw6Is.png) 
+![](http://i.imgur.com/Ohi9azl.png) 
+![](http://i.imgur.com/ZZWw6Is.png) 
 
 ![](http://i.imgur.com/xI7rhC2.png)
 
