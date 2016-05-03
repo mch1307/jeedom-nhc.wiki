@@ -13,4 +13,5 @@ Then test install:
     sudo npm -v
 
 Setup pm2
+
     sudo npm install -g pm2
