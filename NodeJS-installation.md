@@ -9,4 +9,8 @@ Install NodeJS v 4.4.3
  
 Then test install:
 
-    node -v
+    sudo node -v
+    sudo npm -v
+
+Setup pm2
+    sudo npm install -g pm2
