@@ -12,6 +12,12 @@ Then test install:
     sudo node -v
     sudo npm -v
 
-Setup pm2
+Setup supervisor
 
-    sudo npm install -g pm2
+    sudo apt-get install supervisor
+    
+edit /etc/supervisor/conf.d/jeedom-nhc.conf
+
+
+    supervisorctl reread  
+    supervisorctl update 
