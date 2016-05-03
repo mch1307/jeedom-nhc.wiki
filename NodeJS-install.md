@@ -1,6 +1,6 @@
 # Raspberry PI2
 
-Install NodeJS v 4.4.3
+## Install NodeJS v 4.4.3
 
     wget https://nodejs.org/dist/v4.4.3/node-v4.4.3-linux-armv7l.tar.xz
     tar -xvf node-v4.4.3-linux-armv7l.tar.xz 
@@ -12,7 +12,7 @@ Then test install:
     sudo node -v
     sudo npm -v
 
-Setup supervisor
+## Setup supervisor
 
     sudo apt-get install supervisor
     
