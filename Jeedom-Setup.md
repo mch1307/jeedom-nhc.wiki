@@ -13,6 +13,7 @@ Create new equipment of type Script
 ![](http://i.imgur.com/xI7rhC2.png)
 
 Now setup the different scripts that will allow the equipment to send commands and receive updates to/from the daemon. The script names must be etat - on - off and updState
+
 1. "etat": info script: a script that will allow Jeedom to know that current state of the device:
 
 2. "on": action script (http) will allow the daemon to switch device on
