@@ -16,7 +16,7 @@ Then test install:
 
     sudo apt-get install supervisor
     
-edit /etc/supervisor/conf.d/jeedom-nhc.conf as follows:
+edit /etc/supervisor/conf.d/jeedom-nhc.conf as follows, customize the path of command and the environment variables to your needs:
 
     [program:jeedom-nhc]
     command=node /opt/jeedom-nhc/server.js
