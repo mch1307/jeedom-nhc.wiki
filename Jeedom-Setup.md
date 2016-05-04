@@ -1,5 +1,5 @@
 ## Jeedom Object (room)
-Setup Jeedom object as Niko room, sharing the exact same name than the one defined in Niko Home Control.
+Setup Jeedom object as room have been setup in Niko, sharing the exact same name than the one defined in Niko Home Control.
 Case is not sensitive.
 
 ![JeedomObject](http://i.imgur.com/szznCAk.png)
