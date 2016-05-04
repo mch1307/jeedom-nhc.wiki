@@ -26,7 +26,7 @@ edit /etc/supervisor/conf.d/jeedom-nhc.conf as follows:
     stderr_logfile=/var/log/jeedomnhc.err.log
     stdout_logfile=/var/log/jeedomnhc.out.log
     user=www-data
-    environment=JEEHOST="jeedom.cs.local",JEEAPI="h8fPeGAVddUMMIrhjGpn",JEEURL="http://jeedom.cs.local",NHCHOST="10.32.2.50",LOGLEVEL="INFO"
+    environment=JEEHOST="jeedom IP",JEEAPI="jeedom api key",JEEURL="http://jeedom_IP (add /jeedom if needed)",NHCHOST="nhc IP",LOGLEVEL="INFO"
 
 Update supervisor conf:
 
