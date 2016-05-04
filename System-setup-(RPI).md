@@ -28,7 +28,7 @@ edit /etc/supervisor/conf.d/jeedom-nhc.conf as follows:
     user=www-data
     environment=JEEHOST="jeedom.cs.local",JEEAPI="h8fPeGAVddUMMIrhjGpn",JEEURL="http://jeedom.cs.local",NHCHOST="10.32.2.50",LOGLEVEL="INFO"
 
-
+Update supervisor conf:
 
     supervisorctl reread  
     supervisorctl update 
