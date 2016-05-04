@@ -16,7 +16,18 @@ Then test install:
 
     sudo apt-get install supervisor
     
-edit /etc/supervisor/conf.d/jeedom-nhc.conf
+edit /etc/supervisor/conf.d/jeedom-nhc.conf as follows:
+
+    [program:jeedom-nhc]
+    command=node /opt/jeedom-nhc/server.js
+    autostart=true
+    autorestart=true
+    environment=NODE_ENV=production
+    stderr_logfile=/var/log/jeedomnhc.err.log
+    stdout_logfile=/var/log/jeedomnhc.out.log
+    user=www-data
+    environment=JEEHOST="jeedom.cs.local",JEEAPI="h8fPeGAVddUMMIrhjGpn",JEEURL="http://jeedom.cs.local",NHCHOST="10.32.2.50",LOGLEVEL="INFO"
+
 
 
     supervisorctl reread  
